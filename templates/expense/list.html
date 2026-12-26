@@ -1,0 +1,47 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expenses</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <div class="header-bar">
+            <h1>Expenses</h1>
+            <div class="header-actions">
+                <a href="{% url 'expense_category_list' %}" class="btn btn-secondary">Categories</a>
+                <a href="{% url 'expense_create' %}" class="btn btn-primary">Add Expense</a>
+            </div>
+        </div>
+
+        <div class="total-box">
+            Total: <strong>{{ total }} smn</strong>
+        </div>
+
+        <div class="grid">
+            {% for expense in expenses %}
+                <div class="card">
+                    <div class="card-body">
+                        <span class="card-category">{{ expense.category.name }}</span>
+                        <h2 class="card-title">{{ expense.name }}</h2>
+                        <p class="card-meta">
+                            {{ expense.date|date:"d.m.Y" }}{% if expense.comment %} · {{ expense.comment }}{% endif %}
+                        </p>
+                        <p class="card-price">{{ expense.amount }} smn</p>
+
+                        <div class="card-actions">
+                            <a href="{% url 'expense_update' expense.pk %}" class="btn btn-edit">Update</a>
+                            <a href="{% url 'expense_delete' expense.pk %}" class="btn btn-danger">Delete</a>
+                        </div>
+                    </div>
+                </div>
+            {% empty %}
+                <p class="empty">No expenses added yet</p>
+            {% endfor %}
+        </div>
+    </div>
+</body>
+</html>

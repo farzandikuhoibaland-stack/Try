@@ -1,0 +1,261 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: #f4f7f5;
+    color: #2c3e35;
+    line-height: 1.6;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+.header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #dce6e0;
+}
+
+h1 {
+    font-size: 26px;
+    color: #1e3a2f;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    text-align: center;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-primary {
+    background-color: #2e6f40;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #245732;
+}
+
+.btn-edit {
+    background-color: #e8f1ec;
+    color: #2e6f40;
+}
+
+.btn-edit:hover {
+    background-color: #d4e6dc;
+}
+
+.btn-danger {
+    background-color: #d9534f;
+    color: #ffffff;
+}
+
+.btn-danger:hover {
+    background-color: #b83b37;
+}
+
+.btn-secondary {
+    background-color: #e2e8e4;
+    color: #4a5d53;
+}
+
+.btn-secondary:hover {
+    background-color: #cfd8d3;
+}
+
+
+.form-card {
+    max-width: 480px;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.form-card h1 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #3d5247;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="date"],
+.form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd6cf;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #fafcfb;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #2e6f40;
+    background-color: #ffffff;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.form-actions .btn {
+    flex: 1;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background-color: #e9efec;
+}
+
+.card-body {
+    padding: 18px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-category {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #2e6f40;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.card-title {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1e3a2f;
+}
+
+.card-meta {
+    font-size: 14px;
+    color: #63756b;
+    margin-bottom: 12px;
+}
+
+.card-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e3a2f;
+    margin-top: auto;
+    margin-bottom: 14px;
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.card-actions .btn {
+    flex: 1;
+    padding: 8px 12px;
+}
+
+.preview-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 8px;
+    border: 1px solid #cbd6cf;
+}
+
+
+/* ---- Expenses ---- */
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.total-box {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    font-size: 18px;
+    color: #63756b;
+}
+
+.total-box strong {
+    font-size: 26px;
+    color: #2e6f40;
+    margin-left: 6px;
+}
+
+.empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #63756b;
+    padding: 40px 0;
+}
+
+.warning {
+    text-align: center;
+    color: #63756b;
+    margin-bottom: 10px;
+}
+
